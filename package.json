@@ -1,0 +1,11 @@
+{
+  "name": "lamiscope",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Read Solana token holders, funding links and transactions from the chain.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=24.2" },
+  "bin": { "lamiscope": "bin/lamiscope.mjs" },
+  "scripts": { "test": "node --test" }
+}
