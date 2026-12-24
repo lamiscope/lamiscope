@@ -1,8 +1,18 @@
-<img src=".github/logo.png" height="72" alt="Lamiscope logo">
+![Lamiscope](.github/banner.png)
 
 # Lamiscope
 
 See who holds a Solana coin, who funded them, and what a trade really did.
+
+[Website](https://www.lamiscope.com) · [Scanner](https://www.lamiscope.com/scanner) · [Docs](https://www.lamiscope.com/docs) · [X](https://x.com/Lamiscope)
+
+**Official CA (Solana)**
+
+```text
+LamiGPr7V1p6FMZo6jUygEtPGA7cz4LqLTVrc7cBwgY
+```
+
+[Scan it live](https://www.lamiscope.com/scanner#mint=LamiGPr7V1p6FMZo6jUygEtPGA7cz4LqLTVrc7cBwgY)
 
 This is the engine behind [lamiscope.com](https://www.lamiscope.com). It has no dependencies.
 
